@@ -1,0 +1,571 @@
+{
+  "date": "2026-10-18",
+  "date_fr": "dimanche 18 octobre 2026",
+  "generated_at": "2026-10-18T04:49:09+00:00",
+  "chapeau": "Donald Trump a signé un décret exemptant la Russie de nouvelles sanctions prévues par une loi du Congrès, au nom de « l'intérêt national » des États-Unis. En France, les manifestations contre la vie chère du 17 octobre ont réuni 550 000 personnes selon le ministre de l'Intérieur et 800 000 selon les organisateurs, avec des violences. En Belgique, des manifestations de jeunes ont tourné aux affrontements à Bruxelles et à Liège, et le gouvernement fédéral a choisi un budget pluriannuel devant dégager 10 milliards d'euros d'économies.",
+  "topics": [
+    {
+      "titre": "Trump exempte la Russie de nouvelles sanctions",
+      "texte": "Donald Trump a signé vendredi soir un décret exemptant la Russie de nouvelles sanctions prévues par une loi récemment adoptée par le Congrès, au nom de « l'intérêt national » des États-Unis, selon Le Soir et La Libre. Le Monde précise que le président a gelé l'application d'un texte visant les importateurs d'hydrocarbures russes, après l'accord annoncé le 11 octobre pour acheter du gazole à la Russie. La BBC évoque une suspension temporaire, motivée par des préoccupations de « sécurité nationale ». Selon L'Echo, Moscou se réjouit, tandis que l'Europe promet de ne pas lâcher Kiev. L'Ukraine redoute un affaiblissement du soutien américain.",
+      "rubrique": "Monde",
+      "ids_sources": [
+        "af4ea3e88",
+        "ab6bb1637",
+        "adf00cc2a",
+        "a627b93e5",
+        "ad5acecc4",
+        "a5f834326"
+      ],
+      "sources": [
+        {
+          "source": "Le Monde",
+          "titre": "Trump exempte la Russie de nouvelles sanctions, alors que Moscou cible les infrastructures énergétiques ukrainiennes",
+          "url": "https://www.lemonde.fr/international/article/2026/10/18/trump-exempte-la-russie-de-nouvelles-sanctions-alors-que-moscou-cible-les-infrastructures-energetiques-ukrainiennes_6796993_3210.html"
+        },
+        {
+          "source": "BBC World",
+          "titre": "Trump waives several Russia sanctions as row with Zelensky intensifies",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5yvzv7rp0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "L'Echo",
+          "titre": "Trump exempte la Russie de nouvelles sanctions, Moscou se réjouit",
+          "url": "https://www.lecho.be/r/t/1/id/10696076"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "Trump épargne la Russie de nouvelles sanctions, Moscou jubile",
+          "url": "https://www.lesoir.be/777424/article/2026-10-17/trump-epargne-la-russie-de-nouvelles-sanctions-moscou-jubile"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "Donald Trump exempte la Russie de nouvelles sanctions adoptées par le Congrès",
+          "url": "https://www.lesoir.be/777410/article/2026-10-17/donald-trump-exempte-la-russie-de-nouvelles-sanctions-adoptees-par-le-congres"
+        },
+        {
+          "source": "La Libre",
+          "titre": "Trump exempte la Russie de nouvelles sanctions invoquant \"l'intérêt national des États-Unis\"",
+          "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/10/17/trump-exempte-la-russie-de-nouvelles-sanctions-invoquant-linteret-national-des-etats-unis-UR5Q676DGVHBDKXOBAOOP6B5PA/"
+        }
+      ],
+      "importance": 5,
+      "score": 57,
+      "nb_articles": 9
+    },
+    {
+      "titre": "Manifestations de jeunes et émeutes à Bruxelles et Liège",
+      "texte": "Des manifestations de jeunes ont tourné à la tension samedi 17 octobre à Bruxelles et à Liège, selon plusieurs médias. D'après L'Echo, plusieurs centaines de jeunes y ont pris part, le jour d'une grande mobilisation en France. À Bruxelles, un rassemblement d'une centaine de personnes près de la gare Centrale vers 10h00 (La Libre) a été suivi d'affrontements vers 12h30, avec gaz lacrymogène et canon à eau (Le Soir). Le Soir fait aussi état de voitures incendiées et d'arrestations ; la RTBF mentionne des poubelles brûlées et une voiture retournée. Des stations de métro ont été fermées (La Libre). Le siège de la fédération bruxelloise du PS a été attaqué (La Libre). Le ministre de l'Intérieur Bernard Quintin a dénoncé une « violence pure et simple » (Le Vif). Selon la RTBF, le calme est revenu vers 20h00.",
+      "rubrique": "Belgique",
+      "ids_sources": [
+        "a52686247",
+        "a99c2384f",
+        "ae2734bfa",
+        "a3f2e7eb9",
+        "af618836d",
+        "a4ac182a0",
+        "ae37f5852",
+        "ac6f0096e"
+      ],
+      "sources": [
+        {
+          "source": "L'Echo",
+          "titre": "Mobilisation des jeunes à Liège et à Bruxelles: des manifestations sous tension ce samedi",
+          "url": "https://www.lecho.be/r/t/1/id/10696086"
+        },
+        {
+          "source": "RTBF Info",
+          "titre": "Contestation à Bruxelles et à Liège : poubelles incendiées, voiture retournée... Retour au calme en soirée après une journée très mouvementée",
+          "url": "https://www.rtbf.be/article/contestation-a-bruxelles-et-a-liege-poubelles-incendiees-voiture-retournee-retour-au-calme-en-soiree-apres-une-journee-tres-mouvementee-11801756"
+        },
+        {
+          "source": "La Libre",
+          "titre": "Siège bruxellois du PS attaqué: le parti et... Georges-Louis Bouchez réagissent",
+          "url": "https://www.lalibre.be/belgique/politique-belge/2026/10/17/la-mise-a-sac-du-siege-bruxellois-du-ps-est-inacceptable-SVOA4KPSBRFP3JF6SXKBZNH4IA/"
+        },
+        {
+          "source": "Le Vif",
+          "titre": "Manifestations à Liège et Bruxelles: Bernard Quintin condamne une «violence pure et simple»",
+          "url": "https://www.levif.be/belgique/manifestations-a-liege-et-bruxelles-bernard-quintin-condamne-une-violence-pure-et-simple/"
+        },
+        {
+          "source": "La Libre",
+          "titre": "Emeutes à Bruxelles: le point sur les stations de métro fermées et les lignes interrompues",
+          "url": "https://www.lalibre.be/belgique/mobilite/2026/10/17/emeutes-a-bruxelles-le-point-sur-les-stations-de-metro-fermees-et-les-lignes-interrompues-CPDXTRHVHRDMBIOIYJMWZ6WJIQ/"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "Voitures incendiées, gaz lacrymogène, arrestations… une journée de manifestation sous tension à Bruxelles",
+          "url": "https://www.lesoir.be/777456/article/2026-10-17/voitures-incendiees-gaz-lacrymogene-arrestations-une-journee-de-manifestation"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "Bruxelles : nouveaux affrontements entre policiers et manifestants",
+          "url": "https://www.lesoir.be/777439/article/2026-10-17/bruxelles-nouveaux-affrontements-entre-policiers-et-manifestants"
+        },
+        {
+          "source": "La Libre",
+          "titre": "Une centaine de jeunes rassemblés gare Centrale à Bruxelles",
+          "url": "https://www.lalibre.be/regions/bruxelles/2026/10/17/une-centaine-de-jeunes-rassembles-gare-centrale-a-bruxelles-3FMI4HPKH5A2TJ7RZEW5R5CPGU/"
+        }
+      ],
+      "importance": 4,
+      "score": 45,
+      "nb_articles": 13
+    },
+    {
+      "titre": "Budget fédéral belge : choix d'un budget pluriannuel et recherche de 10 milliards",
+      "texte": "Réuni en comité restreint samedi, le gouvernement fédéral a décidé de se concentrer sur un budget pluriannuel plutôt que sur une loi de stabilité, a annoncé le cabinet du Premier ministre Bart De Wever (La Libre). Selon L'Echo, ce budget doit dégager 10 milliards d'euros d'économies. D'après Le Soir, l'idée d'une loi de stabilité, destinée à rassurer les marchés en cas de recours aux douzièmes provisoires, n'avait pas convaincu le reste du gouvernement. Mercredi, Bart De Wever l'avait proposée à ses partenaires, rappelle la RTBF, qui indique que les discussions reprendront dimanche. Le Soir évoque aussi l'enjeu de crédibilité du Premier ministre.",
+      "rubrique": "Politique",
+      "ids_sources": [
+        "a22a403c4",
+        "a67f58dbb",
+        "a6f5e4dba",
+        "a72e86618",
+        "a1ec9c384"
+      ],
+      "sources": [
+        {
+          "source": "L'Echo",
+          "titre": "Le gouvernement met de côté la piste d'un budget d'urgence et repart en quête des dix milliards",
+          "url": "https://www.lecho.be/r/t/1/id/10696084"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "Bart De Wever, chef responsable : quitte ou double",
+          "url": "https://www.lesoir.be/777393/article/2026-10-17/bart-de-wever-chef-responsable-quitte-ou-double"
+        },
+        {
+          "source": "RTBF Info",
+          "titre": "Budget fédéral : ce sera un budget pluriannuel avec un effort de 10 milliards d'euros, reprise des discussions ce dimanche",
+          "url": "https://www.rtbf.be/article/budget-federal-ce-sera-un-budget-pluriannuel-avec-un-effort-de-10-milliards-d-euros-reprise-des-discussions-ce-dimanche-11801547"
+        },
+        {
+          "source": "La Libre",
+          "titre": "Budget fédéral : le gouvernement préfère travailler sur un budget pluriannuel plutôt que de mettre en place une loi de stabilité",
+          "url": "https://www.lalibre.be/belgique/politique-belge/2026/10/17/budget-federal-le-gouvernement-prefere-travailler-sur-un-budget-pluriannuel-DFAU4YWXUNB5NHZDTAAX5TJDLY/"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "Budget : la proposition de Bart De Wever écartée par le kern",
+          "url": "https://www.lesoir.be/777443/article/2026-10-17/budget-la-proposition-de-bart-de-wever-ecartee-par-le-kern"
+        }
+      ],
+      "importance": 4,
+      "score": 45,
+      "nb_articles": 10
+    },
+    {
+      "titre": "Homme menaçant de faire exploser son véhicule sur l'E25 à Sprimont",
+      "texte": "L'homme qui menaçait de faire exploser son véhicule sur l'E25 à Sprimont s'est rendu sans violence, samedi, après des négociations avec la police, a annoncé le bourgmestre Luc Delvaux, cité par Le Soir. Selon La Libre, il avait affirmé que sa voiture était piégée après un accident impliquant trois véhicules. La commune avait déclenché la phase communale de gestion de crise et fermé l'autoroute dans les deux sens, entre les sorties Sprimont et Aywaille, direction Luxembourg. D'après la RTBF, la reddition a été confirmée à 13h40, la phase de crise levée et l'axe rouvert dans les deux sens.",
+      "rubrique": "Belgique",
+      "ids_sources": [
+        "a2a71252d",
+        "a813c4943",
+        "a2dbbe589",
+        "a11c3949a"
+      ],
+      "sources": [
+        {
+          "source": "Le Soir",
+          "titre": "L’homme qui menaçait de faire exploser son véhicule sur l’E25 à Sprimont s’est rendu",
+          "url": "https://www.lesoir.be/777448/article/2026-10-17/lhomme-qui-menacait-de-faire-exploser-son-vehicule-sur-le25-sprimont-sest-rendu"
+        },
+        {
+          "source": "RTBF Info",
+          "titre": "L’automobiliste menaçant qui bloquait la E25 s’est rendu, la phase communale de crise est levée, l'autoroute rouverte dans les deux sens",
+          "url": "https://www.rtbf.be/article/l-automobiliste-menacant-qui-bloquait-la-e25-s-est-rendu-la-phase-communale-de-crise-est-levee-l-autoroute-rouverte-dans-les-deux-sens-11784808"
+        },
+        {
+          "source": "La Libre",
+          "titre": "L'homme qui menacait de faire exploser son véhicule à Sprimont vient de se rendre",
+          "url": "https://www.lalibre.be/regions/liege/2026/10/17/un-homme-menace-de-faire-exploser-son-vehicule-a-sprimont-le25-est-fermee-ZEWFVQWHWFD2DGWYFF72F5NWYY/"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "Un homme menace de faire exploser son véhicule, des négociations en cours",
+          "url": "https://www.lesoir.be/777438/article/2026-10-17/un-homme-menace-de-faire-exploser-son-vehicule-des-negociations-en-cours"
+        }
+      ],
+      "importance": 4,
+      "score": 43,
+      "nb_articles": 6
+    },
+    {
+      "titre": "Manifestations contre la vie chère en France le 17 octobre et violences",
+      "texte": "Les manifestations contre la vie chère du samedi 17 octobre en France ont rassemblé 550 000 personnes selon le ministre de l'Intérieur, Laurent Nuñez, et 800 000 selon les organisateurs, d'après Le Monde. Elles ont été marquées par des violences : voitures et bâtiments incendiés, magasins saccagés, rapporte la BBC. À Limoges, l'hôtel de ville a été détruit par un incendie, sans blessé à ce stade selon Le Soir. Les bilans d'interpellations diffèrent : 400 à 20 h selon L'Echo, plus d'un millier d'après la BBC. À six mois de la présidentielle, droite et bloc central réclament la fermeté, tandis que la gauche met en cause le maintien de l'ordre (L'Echo). Le gouvernement met en garde contre l'instrumentalisation politique (Le Soir).",
+      "rubrique": "Europe",
+      "ids_sources": [
+        "a881cbb59",
+        "a2fff25c8",
+        "a496c59c1",
+        "a9a6b28be",
+        "a677a5979",
+        "a59b22706",
+        "a0b082b74"
+      ],
+      "sources": [
+        {
+          "source": "Le Monde",
+          "titre": "Mobilisation du 17 octobre : des manifestations d’ampleur conclues dans le chaos",
+          "url": "https://www.lemonde.fr/societe/article/2026/10/18/mobilisation-du-17-octobre-des-manifestations-d-ampleur-conclues-dans-le-chaos_6797034_3224.html"
+        },
+        {
+          "source": "BBC World",
+          "titre": "How day of protests unfolded as disorder breaks out across France",
+          "url": "https://www.bbc.co.uk/news/videos/cwz0vy770gpzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "L'Echo",
+          "titre": "Scènes de saccage et de pillage à grande échelle en France, en marge de manifestations dans plusieurs grandes villes",
+          "url": "https://www.lecho.be/r/t/1/id/10696085"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "Une mairie réduite en cendre après les débordements des manifestations en France",
+          "url": "https://www.lesoir.be/777491/article/2026-10-17/une-mairie-reduite-en-cendre-apres-les-debordements-des-manifestations-en-france"
+        },
+        {
+          "source": "BBC World",
+          "titre": "Violent clashes, looting and buildings ablaze in France as over 1,000 arrested after protests",
+          "url": "https://www.bbc.co.uk/news/articles/c6d937wedj7jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "L'Echo",
+          "titre": "Violences en marge du 17 octobre en France: duel à distance entre Marine Le Pen et Jean-Luc Mélenchon",
+          "url": "https://www.lecho.be/r/t/1/id/10696091"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "En France, la mobilisation contre la vie chère éclipsée par des scènes d’une grande violence",
+          "url": "https://www.lesoir.be/777479/article/2026-10-17/en-france-la-mobilisation-contre-la-vie-chere-eclipsee-par-des-scenes-dune"
+        }
+      ],
+      "importance": 4,
+      "score": 47,
+      "nb_articles": 15
+    },
+    {
+      "titre": "Attaques de drones contre des navires en mer Noire",
+      "texte": "La Roumanie a annoncé samedi avoir abattu deux drones au-dessus de la mer Noire, selon La Libre, qui évoque une multiplication d'attaques d'aéronefs similaires contre des navires, considérées comme une répercussion de la guerre en Ukraine. D'après Le Soir, sept navires marchands ont été touchés en dix jours au large de la Roumanie et de la Bulgarie ; l'un d'eux, pour la première fois, se trouvait dans les eaux territoriales roumaines. Le quotidien cite l'analyse selon laquelle « Moscou teste les alliés de l'Otan ». Dans une chronique, Le Vif voit dans ces ciblages l'illustration d'une stratégie russe de guerre « sous le seuil » contre les membres de l'OTAN.",
+      "rubrique": "Europe",
+      "ids_sources": [
+        "a0aace6df",
+        "a2eba1575",
+        "abd81436e"
+      ],
+      "sources": [
+        {
+          "source": "La Libre",
+          "titre": "La Roumanie a abattu deux drones dans son espace aérien au-dessus de la mer Noire",
+          "url": "https://www.lalibre.be/international/europe/2026/10/17/la-roumanie-a-abattu-deux-drones-dans-son-espace-aerien-au-dessus-de-la-mer-noire-LHUKHPMWTZAZZL4AEMCPZODVHY/"
+        },
+        {
+          "source": "RTBF Info",
+          "titre": "Guerre en Ukraine : la Roumanie a abattu deux drones dans son espace aérien au-dessus de la mer Noire",
+          "url": "https://www.rtbf.be/article/guerre-en-ukraine-la-roumanie-a-abattu-deux-drones-dans-son-espace-aerien-au-dessus-de-la-mer-noire-11801921"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "En mer Noire, « Moscou teste les alliés de l’Otan » en attaquant les navires",
+          "url": "https://www.lesoir.be/777311/article/2026-10-16/en-mer-noire-moscou-teste-les-allies-de-lotan-en-attaquant-les-navires"
+        },
+        {
+          "source": "Le Vif",
+          "titre": "«La Russie n’a pas toujours besoin de violer une frontière pour faire sentir son souffle» (chronique)",
+          "url": "https://www.levif.be/opinions/chroniques/la-russie-na-pas-toujours-besoin-de-violer-une-frontiere-pour-faire-sentir-son-souffle-chronique/"
+        }
+      ],
+      "importance": 4,
+      "score": 43,
+      "nb_articles": 3
+    },
+    {
+      "titre": "Attaque de colons contre un convoi diplomatique européen en Cisjordanie",
+      "texte": "Des colons israéliens ont attaqué samedi un convoi de diplomates européens en visite en Cisjordanie occupée. Selon Le Monde, Bernard Baudoux, maire français de 78 ans, a été roué de coups. Les sources divergent sur la présence belge : L'Echo évoque deux Belges, la RTBF et La Libre une diplomate, Le Soir un diplomate. Le ministre belge des Affaires étrangères, Maxime Prévot, a condamné l'attaque « avec la plus grande fermeté », rapporte L'Echo. D'après la BBC, l'armée israélienne condamne les violences, mais le bureau de Benyamin Nétanyahou parle de campagne de « désinformation ». Selon Le Monde, ce bureau affirme que les diplomates auraient dû coordonner leurs déplacements avec l'armée.",
+      "rubrique": "Monde",
+      "ids_sources": [
+        "a9a7185ad",
+        "a46647e00",
+        "a8c5b2ef2",
+        "a5493540c",
+        "a80f6e17c",
+        "a36c7009f"
+      ],
+      "sources": [
+        {
+          "source": "Le Monde",
+          "titre": "En Cisjordanie occupée, des colons attaquent un convoi diplomatique européen et frappent un maire français",
+          "url": "https://www.lemonde.fr/international/article/2026/10/18/en-cisjordanie-des-colons-attaquent-un-convoi-diplomatique-europeen-et-frappent-un-maire-du-nord-de-la-france_6796789_3210.html"
+        },
+        {
+          "source": "BBC World",
+          "titre": "European diplomats attacked by Israeli settlers in West Bank",
+          "url": "https://www.bbc.co.uk/news/articles/c962ydpmjm3zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "Cisjordanie : un convoi européen dont un diplomate belge attaqué par des colons",
+          "url": "https://www.lesoir.be/777472/article/2026-10-17/cisjordanie-un-convoi-europeen-dont-un-diplomate-belge-attaque-par-des-colons"
+        },
+        {
+          "source": "L'Echo",
+          "titre": "Un convoi de diplomates européens, dont des Belges, attaqué en Cisjordanie",
+          "url": "https://www.lecho.be/r/t/1/id/10696087"
+        },
+        {
+          "source": "RTBF Info",
+          "titre": "Guerre au Moyen-Orient : la Belgique condamne l'attaque d'un convoi européen par des colons israéliens, une Belge faisait partie du groupe",
+          "url": "https://www.rtbf.be/article/guerre-au-moyen-orient-la-belgique-condamne-l-attaque-d-un-convoi-europeen-par-des-colons-israeliens-une-belge-faisait-partie-du-groupe-11801908"
+        },
+        {
+          "source": "La Libre",
+          "titre": "Des colons israéliens attaquent un convoi diplomatique européen et rouent de coups un maire français: une diplomate belge également visée",
+          "url": "https://www.lalibre.be/international/moyen-orient/2026/10/17/des-colons-israeliens-attaquent-un-convoi-diplomatique-europeen-et-rouent-de-coups-un-maire-francais-le-consul-general-de-belgique-egalement-vise-2PXDG7GPDNDATPZQZB7XFVTKJQ/"
+        }
+      ],
+      "importance": 4,
+      "score": 46,
+      "nb_articles": 6
+    },
+    {
+      "titre": "Brésil : élection d'octobre et enjeux environnementaux",
+      "texte": "À l'approche de l'élection brésilienne du 25 octobre, l'avenir de la politique environnementale du pays est au cœur du débat. Selon Le Monde, le candidat d'extrême droite Flavio Bolsonaro, s'il est élu, entend restreindre la démarcation de nouvelles terres indigènes, encourager la production de pesticides et favoriser l'exploitation minière, pétrolière et gazière. Le quotidien évoque les craintes de nouveaux reculs pour l'environnement. D'après la BBC, la déforestation de l'Amazonie enregistre de son côté une baisse record, alors qu'elle avait progressé sous la présidence de Jair Bolsonaro. La BBC rappelle le rôle de la forêt amazonienne comme rempart face au changement climatique.",
+      "rubrique": "Environnement",
+      "ids_sources": [
+        "a44019410",
+        "a491ff4aa"
+      ],
+      "sources": [
+        {
+          "source": "Le Monde",
+          "titre": "Au Brésil, la perspective d’un retour de l’extrême droite fait craindre de nouveaux reculs pour l’environnement",
+          "url": "https://www.lemonde.fr/planete/article/2026/10/18/au-bresil-la-perspective-d-un-retour-de-l-extreme-droite-fait-craindre-de-nouveaux-reculs-pour-l-environnement_6796998_3244.html"
+        },
+        {
+          "source": "BBC World",
+          "titre": "Brazil sees record fall in Amazon deforestation as key election looms",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8rzg6zl00o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "importance": 4,
+      "score": 42,
+      "nb_articles": 2
+    },
+    {
+      "titre": "Deux navires touchés par des tirs près du détroit d'Ormuz",
+      "texte": "Deux navires ont été touchés par des tirs de lance-roquettes à plusieurs centaines de kilomètres du détroit d'Ormuz, rapporte Le Soir. Selon le quotidien, ces incidents surviennent dans un contexte de tensions au Moyen-Orient, après la guerre déclenchée fin février par des frappes des États-Unis et d'Israël contre l'Iran. Le Soir rappelle qu'un cinquième des hydrocarbures mondiaux transitait par ce détroit avant le conflit. Les éléments fournis ne précisent ni l'identité des navires, ni l'origine des tirs, ni un éventuel bilan humain ou matériel.",
+      "rubrique": "Monde",
+      "ids_sources": [
+        "a3570b0a1"
+      ],
+      "sources": [
+        {
+          "source": "Le Soir",
+          "titre": "Deux navires touchés par un « tir de lance-roquettes » à plusieurs centaines de km du détroit d’Ormuz",
+          "url": "https://www.lesoir.be/777422/article/2026-10-17/deux-navires-touches-par-un-tir-de-lance-roquettes-plusieurs-centaines-de-km-du"
+        }
+      ],
+      "importance": 4,
+      "score": 41,
+      "nb_articles": 1
+    },
+    {
+      "titre": "Condamnation à perpétuité d'une directrice de crèche en Chine",
+      "texte": "Une directrice de crèche en Chine a été condamnée à la prison à perpétuité après l'empoisonnement de centaines d'enfants, rapporte la BBC. Selon le média britannique, la responsable et cinq membres du personnel ont été reconnus coupables d'avoir utilisé dans les repas une peinture non comestible afin de les rendre plus attrayants. L'article ne précise pas, dans les éléments fournis, le sort judiciaire des cinq employés, le nombre exact d'enfants touchés ni leur état de santé. La BBC évoque des centaines d'enfants empoisonnés.",
+      "rubrique": "Monde",
+      "ids_sources": [
+        "aa01117fa"
+      ],
+      "sources": [
+        {
+          "source": "BBC World",
+          "titre": "Nursery owner in China jailed for life after hundreds of children poisoned",
+          "url": "https://www.bbc.co.uk/news/articles/cqe9lx54g7x9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "importance": 4,
+      "score": 41,
+      "nb_articles": 1
+    },
+    {
+      "titre": "Tensions sur la migration lors de la rencontre des dirigeants européens",
+      "texte": "La migration a provoqué de vives tensions entre dirigeants européens lors de leur rencontre, selon Le Soir, qui parle d'une table « virée au ring de boxe ». Le quotidien précise qu'il s'agissait de la première réunion des dirigeants européens depuis la crise de Ceuta. L'atmosphère y était tendue sur ce dossier, d'après Le Soir. Les extraits fournis ne détaillent ni les positions défendues par chaque dirigeant, ni les décisions éventuellement prises, ni le déroulé précis des échanges. Aucune autre source ne permet à ce stade de recouper ces informations.",
+      "rubrique": "Europe",
+      "ids_sources": [
+        "a18b8d670"
+      ],
+      "sources": [
+        {
+          "source": "Le Soir",
+          "titre": "Autour de la table européenne, la migration a viré au ring de boxe",
+          "url": "https://www.lesoir.be/777378/article/2026-10-16/autour-de-la-table-europeenne-la-migration-vire-au-ring-de-boxe"
+        }
+      ],
+      "importance": 4,
+      "score": 41,
+      "nb_articles": 1
+    },
+    {
+      "titre": "Le pape Léon XIV quitte l'hôpital après son opération au poumon",
+      "texte": "Le pape Léon XIV a quitté l'hôpital Gemelli de Rome et est rentré au Vatican samedi, quatre jours après son opération. Il avait été opéré d'un nodule pulmonaire cancéreux, selon Le Monde et Le Soir. D'après La Libre, il a été « jugé apte à sortir », ce qu'a annoncé le Vatican. La RTBF indique que cette décision tient compte des analyses sanguines, d'une radiographie thoracique réalisée le matin même et d'une évaluation médicale. Le Monde rapporte que l'un de ses médecins a décrit un « état clinique absolument satisfaisant ». Selon la BBC, le pontife de 71 ans doit donner dimanche la prière de l'Angélus et la bénédiction sur la place Saint-Pierre.",
+      "rubrique": "Société",
+      "ids_sources": [
+        "a5a8dc46a",
+        "a54f34950",
+        "a63dfb652",
+        "a6fdc5770",
+        "a4e7ca865"
+      ],
+      "sources": [
+        {
+          "source": "Le Monde",
+          "titre": "Le pape Léon XIV, jugé « apte » à quitter l’hôpital, est de retour au Vatican, quatre jours après son opération au poumon",
+          "url": "https://www.lemonde.fr/international/article/2026/10/18/le-pape-leon-xiv-juge-apte-a-quitter-l-hopital-est-de-retour-au-vatican-quatre-jours-apres-son-operation-au-poumon_6796756_3210.html"
+        },
+        {
+          "source": "Le Soir",
+          "titre": "Le pape Léon XIV rentre au Vatican, quatre jours après son opération du poumon",
+          "url": "https://www.lesoir.be/777460/article/2026-10-17/le-pape-leon-xiv-rentre-au-vatican-quatre-jours-apres-son-operation-du-poumon"
+        },
+        {
+          "source": "RTBF Info",
+          "titre": "Le pape Léon XIV est rentré au Vatican après son opération à l'hôpital Gemelli de Rome",
+          "url": "https://www.rtbf.be/article/le-pape-leon-xiv-est-rentre-au-vatican-apres-son-operation-a-l-hopital-gemelli-de-rome-11801784"
+        },
+        {
+          "source": "BBC World",
+          "titre": "Pope discharged from hospital days after lung cancer surgery",
+          "url": "https://www.bbc.co.uk/news/articles/c5x2vkddrkrko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "La Libre",
+          "titre": "Le pape Léon XIV \"jugé apte à sortir\" de l'hôpital, selon ses médecins",
+          "url": "https://www.lalibre.be/international/europe/2026/10/17/le-pape-leon-xiv-juge-apte-a-sortir-de-lhopital-selon-ses-medecins-BIJCWTIF5JGGTCDJ6AGRLJZWWQ/"
+        }
+      ],
+      "importance": 3,
+      "score": 35,
+      "nb_articles": 6
+    }
+  ],
+  "breves": [
+    {
+      "titre": "Redémarrage du réacteur nucléaire de Tihange 3",
+      "url": "https://www.lalibre.be/economie/entreprises-startup/2026/10/17/le-reacteur-nucleaire-de-tihange-3-fournit-a-nouveau-de-lelectricite-ARZL6EOKFVHG7EPUDDUZG3VN2I/",
+      "source": "La Libre",
+      "importance": 3
+    },
+    {
+      "titre": "Décès d'un jeune homme à l'Arc de Triomphe à Paris",
+      "url": "https://www.lesoir.be/777476/article/2026-10-17/un-jeune-homme-decede-apres-setre-jete-de-larc-de-triomphe-samedi-paris",
+      "source": "Le Soir",
+      "importance": 3
+    },
+    {
+      "titre": "Manifestations anti-gouvernementales à Tirana",
+      "url": "https://www.bbc.co.uk/news/articles/crwydey50xeno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "importance": 3
+    },
+    {
+      "titre": "Deadly fire breaks out at Canada military base",
+      "url": "https://www.bbc.co.uk/news/articles/cr86z0w4lxdxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "importance": 3
+    },
+    {
+      "titre": "« La cyberattaque visant les congélateurs des supermarchés montre à quel point Internet et le monde physique sont désormais imbriqués »",
+      "url": "https://www.lemonde.fr/idees/article/2026/10/18/la-cyberattaque-visant-les-congelateurs-des-supermarches-montre-a-quel-point-internet-et-le-monde-physique-sont-desormais-imbriques_6796994_3232.html",
+      "source": "Le Monde",
+      "importance": 3
+    },
+    {
+      "titre": "L'ambassadeur américain en Israël exige la prison pour les colons ayant agressé une journaliste",
+      "url": "https://www.lalibre.be/international/2026/10/18/lambassadeur-americain-en-israel-exige-la-prison-pour-les-colons-ayant-agresse-une-journaliste-ZYN62UT6INFEPNPOBCZDQXEIWM/",
+      "source": "La Libre",
+      "importance": 3
+    },
+    {
+      "titre": "At least 17 dead in crush at Hindu festival event in India",
+      "url": "https://www.bbc.co.uk/news/articles/c820vwq7qg2ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "importance": 3
+    },
+    {
+      "titre": "Morts au travail : en Charente, un rassemblement pour continuer d’alerter sur un fait social",
+      "url": "https://www.lemonde.fr/economie/article/2026/10/17/morts-au-travail-en-charente-un-rassemblement-pour-continuer-d-alerter-sur-un-fait-social_6796585_3234.html",
+      "source": "Le Monde",
+      "importance": 3
+    },
+    {
+      "titre": "Dans le Michigan, une shérif contre Trump : « Dès que j’ai pris mes fonctions, nous avons arrêté toute coopération avec la police de l’immigration »",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/10/17/dans-le-michigan-une-sherif-contre-trump-des-que-j-ai-pris-mes-fonctions-nous-avons-arrete-toute-cooperation-avec-la-police-de-l-immigration_6796481_4500055.html",
+      "source": "Le Monde",
+      "importance": 3
+    },
+    {
+      "titre": "RDC – Belgique : coup de froid diplomatique après des perquisitions visant la famille Tshisekedi",
+      "url": "https://www.rtbf.be/article/rdc-belgique-coup-de-froid-diplomatique-apres-des-perquisitions-visant-la-famille-tshisekedi-11801859",
+      "source": "RTBF Info",
+      "importance": 3
+    },
+    {
+      "titre": "Au Maroc, un nouveau gouvernement formé, mais peu de changement, sauf pour les femmes",
+      "url": "https://www.lemonde.fr/international/article/2026/10/17/au-maroc-un-nouveau-gouvernement-forme-mais-peu-de-changement-sauf-pour-les-femmes_6796443_3210.html",
+      "source": "Le Monde",
+      "importance": 3
+    },
+    {
+      "titre": "Une omoplate de Néandertalien perforée par un projectile de bois découverte",
+      "url": "https://www.lemonde.fr/sciences/article/2026/10/17/une-omoplate-de-neandertalien-perforee-par-un-projectile-de-bois-decouverte_6796409_1650684.html",
+      "source": "Le Monde",
+      "importance": 3
+    },
+    {
+      "titre": "À qui profitera la réforme des droits de succession en Wallonie?",
+      "url": "https://www.lecho.be/r/t/1/id/10695516",
+      "source": "L'Echo",
+      "importance": 3
+    },
+    {
+      "titre": "David Baverez, essayiste et investisseur: «Nous risquons de perdre 30% de notre niveau de vie»",
+      "url": "https://www.levif.be/international/david-baverez-essayiste-et-investisseur-nous-risquons-de-perdre-30-de-notre-niveau-de-vie/",
+      "source": "Le Vif",
+      "importance": 3
+    },
+    {
+      "titre": "Face à l'engouement, la Chine dicte les règles de la course aux robots humanoïdes",
+      "url": "https://www.lecho.be/r/t/1/id/10695887",
+      "source": "L'Echo",
+      "importance": 3
+    }
+  ],
+  "stats": {
+    "articles": 174,
+    "sujets": 12,
+    "sources": 8,
+    "flux_en_echec": 0
+  },
+  "meta": {
+    "models": {
+      "stage1": "claude-haiku-4-5",
+      "stage2": "claude-sonnet-5-5",
+      "stage3": "claude-sonnet-5-5",
+      "stage4": "claude-sonnet-5-5"
+    },
+    "prompts": "d40c9b52",
+    "usage": {
+      "claude-haiku-4-5": {
+        "calls": 7,
+        "input_tokens": 28115,
+        "output_tokens": 15522
+      },
+      "claude-sonnet-5-5": {
+        "calls": 16,
+        "input_tokens": 56165,
+        "output_tokens": 12413
+      }
+    }
+  },
+  "warnings": []
+}

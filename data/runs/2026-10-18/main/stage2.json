@@ -1,0 +1,253 @@
+{
+  "sujets": [
+    {
+      "titre": "Trump exempte la Russie de nouvelles sanctions",
+      "ids": [
+        "af4ea3e88",
+        "ab6bb1637",
+        "a97e69768",
+        "adf00cc2a",
+        "a627b93e5",
+        "ad5acecc4",
+        "aef07802b",
+        "a5f834326",
+        "a277e5050"
+      ],
+      "importance": 5,
+      "score": 57
+    },
+    {
+      "titre": "Manifestations contre la vie chère en France le 17 octobre et violences",
+      "ids": [
+        "a881cbb59",
+        "a2fff25c8",
+        "a496c59c1",
+        "a9a6b28be",
+        "a677a5979",
+        "a0c44ba2b",
+        "a59b22706",
+        "a0b082b74",
+        "a1b42d8f8",
+        "a540a1c61",
+        "a78d25e60",
+        "ab49ea5b9",
+        "a757aaa0a",
+        "ae4951213",
+        "a2cd22d40"
+      ],
+      "importance": 4,
+      "score": 47
+    },
+    {
+      "titre": "Attaque de colons contre un convoi diplomatique européen en Cisjordanie",
+      "ids": [
+        "a9a7185ad",
+        "a46647e00",
+        "a8c5b2ef2",
+        "a5493540c",
+        "a80f6e17c",
+        "a36c7009f"
+      ],
+      "importance": 4,
+      "score": 46
+    },
+    {
+      "titre": "Manifestations de jeunes et émeutes à Bruxelles et Liège",
+      "ids": [
+        "a52686247",
+        "a99c2384f",
+        "ae2734bfa",
+        "a3f2e7eb9",
+        "af618836d",
+        "a4ac182a0",
+        "ae37f5852",
+        "ac6f0096e",
+        "af751bcef",
+        "ab2f917c5",
+        "ad2ff5f50",
+        "a073dfd7d",
+        "a5976a868"
+      ],
+      "importance": 4,
+      "score": 45
+    },
+    {
+      "titre": "Budget fédéral belge : choix d'un budget pluriannuel et recherche de 10 milliards",
+      "ids": [
+        "a67f58dbb",
+        "a1ec9c384",
+        "aef1d1d2d",
+        "a72e86618",
+        "a22a403c4",
+        "a6f5e4dba",
+        "ae4ac5b2a",
+        "a3c8405df",
+        "adb2dd7c9",
+        "acda56973"
+      ],
+      "importance": 4,
+      "score": 45
+    },
+    {
+      "titre": "Homme menaçant de faire exploser son véhicule sur l'E25 à Sprimont",
+      "ids": [
+        "a2a71252d",
+        "a813c4943",
+        "a2dbbe589",
+        "a11c3949a",
+        "af6abb3a7",
+        "a6499e4c2"
+      ],
+      "importance": 4,
+      "score": 43
+    },
+    {
+      "titre": "Attaques de drones contre des navires en mer Noire",
+      "ids": [
+        "a0aace6df",
+        "a2eba1575",
+        "abd81436e"
+      ],
+      "importance": 4,
+      "score": 43
+    },
+    {
+      "titre": "Brésil : élection d'octobre et enjeux environnementaux",
+      "ids": [
+        "a44019410",
+        "a491ff4aa"
+      ],
+      "importance": 4,
+      "score": 42
+    },
+    {
+      "titre": "Condamnation à perpétuité d'une directrice de crèche en Chine",
+      "ids": [
+        "aa01117fa"
+      ],
+      "importance": 4,
+      "score": 41
+    },
+    {
+      "titre": "Deux navires touchés par des tirs près du détroit d'Ormuz",
+      "ids": [
+        "a3570b0a1"
+      ],
+      "importance": 4,
+      "score": 41
+    },
+    {
+      "titre": "Tensions sur la migration lors de la rencontre des dirigeants européens",
+      "ids": [
+        "a18b8d670"
+      ],
+      "importance": 4,
+      "score": 41
+    },
+    {
+      "titre": "Le pape Léon XIV quitte l'hôpital après son opération au poumon",
+      "ids": [
+        "a5a8dc46a",
+        "a54f34950",
+        "a63dfb652",
+        "aef9a7874",
+        "a4e7ca865",
+        "a6fdc5770"
+      ],
+      "importance": 3,
+      "score": 35
+    }
+  ],
+  "breves": [
+    {
+      "titre": "Redémarrage du réacteur nucléaire de Tihange 3",
+      "url": "https://www.lalibre.be/economie/entreprises-startup/2026/10/17/le-reacteur-nucleaire-de-tihange-3-fournit-a-nouveau-de-lelectricite-ARZL6EOKFVHG7EPUDDUZG3VN2I/",
+      "source": "La Libre",
+      "importance": 3
+    },
+    {
+      "titre": "Décès d'un jeune homme à l'Arc de Triomphe à Paris",
+      "url": "https://www.lesoir.be/777476/article/2026-10-17/un-jeune-homme-decede-apres-setre-jete-de-larc-de-triomphe-samedi-paris",
+      "source": "Le Soir",
+      "importance": 3
+    },
+    {
+      "titre": "Manifestations anti-gouvernementales à Tirana",
+      "url": "https://www.bbc.co.uk/news/articles/crwydey50xeno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "importance": 3
+    },
+    {
+      "titre": "Deadly fire breaks out at Canada military base",
+      "url": "https://www.bbc.co.uk/news/articles/cr86z0w4lxdxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "importance": 3
+    },
+    {
+      "titre": "« La cyberattaque visant les congélateurs des supermarchés montre à quel point Internet et le monde physique sont désormais imbriqués »",
+      "url": "https://www.lemonde.fr/idees/article/2026/10/18/la-cyberattaque-visant-les-congelateurs-des-supermarches-montre-a-quel-point-internet-et-le-monde-physique-sont-desormais-imbriques_6796994_3232.html",
+      "source": "Le Monde",
+      "importance": 3
+    },
+    {
+      "titre": "L'ambassadeur américain en Israël exige la prison pour les colons ayant agressé une journaliste",
+      "url": "https://www.lalibre.be/international/2026/10/18/lambassadeur-americain-en-israel-exige-la-prison-pour-les-colons-ayant-agresse-une-journaliste-ZYN62UT6INFEPNPOBCZDQXEIWM/",
+      "source": "La Libre",
+      "importance": 3
+    },
+    {
+      "titre": "At least 17 dead in crush at Hindu festival event in India",
+      "url": "https://www.bbc.co.uk/news/articles/c820vwq7qg2ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "importance": 3
+    },
+    {
+      "titre": "Morts au travail : en Charente, un rassemblement pour continuer d’alerter sur un fait social",
+      "url": "https://www.lemonde.fr/economie/article/2026/10/17/morts-au-travail-en-charente-un-rassemblement-pour-continuer-d-alerter-sur-un-fait-social_6796585_3234.html",
+      "source": "Le Monde",
+      "importance": 3
+    },
+    {
+      "titre": "Dans le Michigan, une shérif contre Trump : « Dès que j’ai pris mes fonctions, nous avons arrêté toute coopération avec la police de l’immigration »",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/10/17/dans-le-michigan-une-sherif-contre-trump-des-que-j-ai-pris-mes-fonctions-nous-avons-arrete-toute-cooperation-avec-la-police-de-l-immigration_6796481_4500055.html",
+      "source": "Le Monde",
+      "importance": 3
+    },
+    {
+      "titre": "RDC – Belgique : coup de froid diplomatique après des perquisitions visant la famille Tshisekedi",
+      "url": "https://www.rtbf.be/article/rdc-belgique-coup-de-froid-diplomatique-apres-des-perquisitions-visant-la-famille-tshisekedi-11801859",
+      "source": "RTBF Info",
+      "importance": 3
+    },
+    {
+      "titre": "Au Maroc, un nouveau gouvernement formé, mais peu de changement, sauf pour les femmes",
+      "url": "https://www.lemonde.fr/international/article/2026/10/17/au-maroc-un-nouveau-gouvernement-forme-mais-peu-de-changement-sauf-pour-les-femmes_6796443_3210.html",
+      "source": "Le Monde",
+      "importance": 3
+    },
+    {
+      "titre": "Une omoplate de Néandertalien perforée par un projectile de bois découverte",
+      "url": "https://www.lemonde.fr/sciences/article/2026/10/17/une-omoplate-de-neandertalien-perforee-par-un-projectile-de-bois-decouverte_6796409_1650684.html",
+      "source": "Le Monde",
+      "importance": 3
+    },
+    {
+      "titre": "À qui profitera la réforme des droits de succession en Wallonie?",
+      "url": "https://www.lecho.be/r/t/1/id/10695516",
+      "source": "L'Echo",
+      "importance": 3
+    },
+    {
+      "titre": "David Baverez, essayiste et investisseur: «Nous risquons de perdre 30% de notre niveau de vie»",
+      "url": "https://www.levif.be/international/david-baverez-essayiste-et-investisseur-nous-risquons-de-perdre-30-de-notre-niveau-de-vie/",
+      "source": "Le Vif",
+      "importance": 3
+    },
+    {
+      "titre": "Face à l'engouement, la Chine dicte les règles de la course aux robots humanoïdes",
+      "url": "https://www.lecho.be/r/t/1/id/10695887",
+      "source": "L'Echo",
+      "importance": 3
+    }
+  ]
+}
