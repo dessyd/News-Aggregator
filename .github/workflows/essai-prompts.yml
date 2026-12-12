@@ -62,7 +62,7 @@ concurrency:
 
 jobs:
   essai:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
       # Fédération d'identité : le SDK échange le jeton OIDC de GitHub contre un jeton d'accès Anthropic.
@@ -140,7 +140,7 @@ jobs:
   deploy:
     # Un push fait avec GITHUB_TOKEN ne déclenche pas la construction de Pages : on déploie explicitement docs/.
     needs: essai
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
       pages: write
